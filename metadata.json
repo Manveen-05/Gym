@@ -1,0 +1,6 @@
+{
+  "name": "BodyWoke - Premium Futuristic Gym",
+  "description": "Premium luxury fitness sanctuary and biomechanical transformation laboratory. Custom training, smart metrics, and elite strength programming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
